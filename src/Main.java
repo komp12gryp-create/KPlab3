@@ -54,7 +54,7 @@ public class Main {
                 }
             } else {
                 System.out.println("Помилка: введено не число.");
-                scanner.next(); // clear incorrect input
+                scanner.next();
             }
         }
         return value;
